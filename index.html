@@ -2,19 +2,211 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>We’ve moved to toolmediadownloader.com</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>We've Moved! | Tool Media Downloader</title>
+
+  <meta name="description" content="Tool Media Downloader has moved to a new address. Visit our new website for free online tools, PDF tools, image tools and media utilities.">
+
   <link rel="canonical" href="https://toolmediadownloader.com/">
-  <script>
-    // Keeps any ?query and #section from the old address
-    window.location.replace("https://toolmediadownloader.com/" + window.location.search + window.location.hash);
-  </script>
-  <noscript>
-    <meta http-equiv="refresh" content="0; url=https://toolmediadownloader.com/">
-  </noscript>
+
+  <meta http-equiv="refresh" content="5;url=https://toolmediadownloader.com/">
+
+  <meta name="theme-color" content="#a71930">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      color: #20202c;
+      background: linear-gradient(135deg, #fff 45%, #ffe8ec 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      padding: 45px 25px;
+      background: white;
+      border-radius: 22px;
+      box-shadow: 0 15px 50px rgba(100, 0, 20, 0.12);
+      border: 1px solid #f5dce1;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 35px;
+      font-size: 19px;
+      font-weight: 800;
+      text-align: left;
+    }
+
+    .logo-icon {
+      background: #b51e37;
+      color: white;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 23px;
+    }
+
+    .logo span {
+      display: block;
+      color: #b51e37;
+      font-size: 13px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffe9ed;
+      color: #a71930;
+      padding: 9px 17px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 7vw, 42px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      color: #171725;
+    }
+
+    h1 span {
+      color: #b51e37;
+    }
+
+    .description {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .domain {
+      background: #f8f5f6;
+      border: 1px solid #f0dce1;
+      border-radius: 12px;
+      padding: 15px 10px;
+      margin-bottom: 25px;
+      color: #a71930;
+      font-size: 17px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .button {
+      display: block;
+      text-decoration: none;
+      background: #b51e37;
+      color: white;
+      padding: 17px 20px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: #8e1429;
+      transform: translateY(-2px);
+    }
+
+    .timer {
+      margin-top: 22px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    .timer strong {
+      color: #b51e37;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
 </head>
-<body style="font-family: sans-serif; text-align: center; padding: 3em 1em;">
-  <h1>We’ve moved</h1>
-  <p>Our new address is <a href="https://toolmediadownloader.com/">toolmediadownloader.com</a>.</p>
+
+<body>
+
+  <main class="container">
+
+    <div class="logo">
+      <div class="logo-icon">↓</div>
+      <div>
+        Tool Media
+        <span>Downloader</span>
+      </div>
+    </div>
+
+    <div class="badge">NEW WEBSITE ADDRESS</div>
+
+    <h1>We've <span>Moved!</span></h1>
+
+    <p class="description">
+      Tool Media Downloader has a new home!
+      We have moved to a new website to provide
+      you with an improved experience.
+      All our visitors are welcome.
+    </p>
+
+    <div class="domain">
+      toolmediadownloader.com
+    </div>
+
+    <a class="button"
+       href="https://toolmediadownloader.com/">
+       Visit Our New Website →
+    </a>
+
+    <p class="timer">
+      You will automatically be redirected in
+      <strong id="countdown">5</strong> seconds.
+    </p>
+
+    <div class="footer">
+      Thank you for being part of Tool Media Downloader.
+    </div>
+
+  </main>
+
+  <script>
+    let seconds = 5;
+
+    const countdown = document.getElementById("countdown");
+
+    const timer = setInterval(function () {
+      seconds--;
+
+      countdown.textContent = seconds;
+
+      if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.replace(
+          "https://toolmediadownloader.com/"
+        );
+      }
+    }, 1000);
+  </script>
+
 </body>
 </html>
